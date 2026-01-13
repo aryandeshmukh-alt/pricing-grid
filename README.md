@@ -326,6 +326,6 @@ From this project, we learned:
 
 * * *
 
-## Demo
+## Live
 
-[Screencast from 2026-01-13 14-05-40.webm](https://github.com/user-attachments/assets/6c7eb1c1-ba01-486a-8925-a784339f5c1b)
+https://aryandeshmukh-alt.github.io/pricing-grid/
